@@ -19,6 +19,8 @@ android {
                 install "lxml"
                 install "ujson"
                 install "pyquery"
+                install "pyquery==2.0.0"
+                install "cssselect==1.2.0"
                 install "requests"
                 install "jsonpath"
                 install "cachetools"
